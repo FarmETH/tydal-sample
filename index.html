@@ -1,13 +1,14 @@
 <!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=robots content=noindex><title>TYDAL sample ads by Tosco</title><style>
 *{margin:0;box-sizing:border-box}body{background:#000;color:#fff;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;padding:48px 24px 64px}main{max-width:1000px;margin:auto}
 h1{font:italic 500 clamp(38px,6vw,64px)/1.05 "Bodoni 72",Didot,"Playfair Display",Georgia,serif;margin-bottom:14px}h2{font-size:18px;font-weight:500;margin:56px 0 18px}p{color:#b5b5b5;line-height:1.5;max-width:60ch}
-.r{position:relative;max-width:400px;margin-top:32px}.r video{width:100%;display:block;aspect-ratio:9/16;background:#111}
+.v{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:32px}figcaption{color:#b5b5b5;font-size:15px;line-height:1.45;margin-top:12px}.r{position:relative}.r video{width:100%;display:block;aspect-ratio:9/16;background:#111}
 .r button{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#fff;color:#000;border:0;border-radius:999px;font:500 17px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;padding:18px 26px;white-space:nowrap;cursor:pointer}
 .r button:focus-visible{outline:3px solid #fff;outline-offset:4px}.g{display:grid;grid-template-columns:1fr 1fr;gap:20px}.g img{width:100%;display:block}
-.n{margin-top:48px;font-size:14px}@media(max-width:620px){.g{grid-template-columns:1fr}}</style></head><body><main>
-<h1>Three sample ads for TYDAL</h1><p>One Reel with sound and two still feed ads, cut only from photos on tydalwear.com.</p>
-<div class=r><video id=v src=reel-v2.mp4 poster=poster-v2.jpg playsinline preload=auto></video><button id=b type=button>Play with sound</button></div>
+.n{margin-top:48px;font-size:14px}@media(max-width:620px){.g,.v{grid-template-columns:1fr}}</style></head><body><main>
+<h1>Sample ads for TYDAL</h1><p>Two Reels with sound and two still feed ads.</p>
+<div class=v><figure><div class=r><video src=reel-footage.mp4 poster=poster-footage.jpg playsinline preload=metadata></video><button type=button>Play with sound</button></div><figcaption>Reel 1: "you could wait." Re-cut from clips in TYDAL's current ads, with a new opening, order and soundtrack.</figcaption></figure>
+<figure><div class=r><video src=reel-v2.mp4 poster=poster-v2.jpg playsinline preload=metadata></video><button type=button>Play with sound</button></div><figcaption>Reel 2: "there was an elevator." Made only from photos on tydalwear.com.</figcaption></figure></div>
 <h2>Still ads for the feed, 4:5</h2>
 <div class=g><img src=feed-lunar.jpg alt="Take the stairs. Lunar FlowTech Set"><img src=feed-carbon.jpg alt="One more set. Carbon FlowTech Set"></div>
-<p class=n>Unofficial concept by Tosco, made for a job application. Not commissioned by TYDAL. Photos and logo belong to TYDAL.</p></main>
-<script>const v=document.getElementById('v'),b=document.getElementById('b');b.onclick=()=>{v.muted=false;v.volume=1;v.controls=true;b.hidden=true;v.currentTime=0;v.play()};v.onended=()=>{v.controls=false;b.hidden=false;b.textContent='Play again'}</script></body></html>
+<p class=n>Unofficial concept by Tosco, made for a job application. Not commissioned by TYDAL. Photos, video clips and logo belong to TYDAL.</p></main>
+<script>document.querySelectorAll('.r').forEach(r=>{const v=r.querySelector('video'),b=r.querySelector('button');b.onclick=()=>{document.querySelectorAll('video').forEach(o=>o!==v&&o.pause());v.muted=false;v.volume=1;v.controls=true;b.hidden=true;v.currentTime=0;v.play()};v.onended=()=>{v.controls=false;b.hidden=false;b.textContent='Play again'}})</script></body></html>
